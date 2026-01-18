@@ -1,0 +1,58 @@
+{
+  "project": "todo-app",
+  "branchName": "main",
+  "featureName": "Basic Todo List",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Display todo list",
+      "description": "As a user, I want to see my todos displayed as a list so I can view what I need to do.",
+      "acceptanceCriteria": [
+        "Page shows a list of todos",
+        "Each todo shows its text",
+        "Empty state shows 'No todos yet'",
+        "Passes stack-appropriate validation (determined at execution time)"
+      ],
+      "priority": 1,
+      "passes": true
+    },
+    {
+      "id": "US-002",
+      "title": "Add new todo",
+      "description": "As a user, I want to add a new todo so I can track new tasks.",
+      "acceptanceCriteria": [
+        "Input field to enter todo text",
+        "Button or Enter key to add todo",
+        "New todo appears in list immediately",
+        "Input clears after adding",
+        "Passes stack-appropriate validation (determined at execution time)"
+      ],
+      "priority": 2,
+      "passes": true
+    },
+    {
+      "id": "US-003",
+      "title": "Mark todo complete",
+      "description": "As a user, I want to mark a todo as complete so I can track my progress.",
+      "acceptanceCriteria": [
+        "Clicking a todo toggles its complete state",
+        "Completed todos show visual distinction (strikethrough or faded)",
+        "Passes stack-appropriate validation (determined at execution time)"
+      ],
+      "priority": 3,
+      "passes": true
+    },
+    {
+      "id": "US-004",
+      "title": "Persist todos",
+      "description": "As a user, I want my todos to persist across page refreshes so I don't lose my list.",
+      "acceptanceCriteria": [
+        "Todos saved to localStorage on every change",
+        "Todos loaded from localStorage on page load",
+        "Passes stack-appropriate validation (determined at execution time)"
+      ],
+      "priority": 4,
+      "passes": true
+    }
+  ]
+}
